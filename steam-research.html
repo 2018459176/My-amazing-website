@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+<title>Beyond the Rankings | Vicky's Digital Journey</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css?v=3">
+
+<meta name="description" content="A reflective Steam research practice examining data representation, transparency, cleaning, matching and visualisation.">
+<link rel="stylesheet" href="steam-research.css?v=1">
+</head>
+<body class="steam-research">
+<a class="skip-link" href="#research-content">Skip to research</a>
+
+
+<header>
+    <h1>Vicky's Digital Journey</h1>
+    <p>Exploring digital creativity, technology, and my learning journey.</p>
+
+    <!-- Minimal animated stars -->
+    <span class="hero-sparkle sparkle-one" aria-hidden="true">✧</span>
+    <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+    <span class="hero-sparkle sparkle-three" aria-hidden="true">✧</span>
+
+    <!-- Minimal line-art rose -->
+    <svg class="hero-rose" viewBox="0 0 100 110" width="55" height="60"
+         style="position:absolute !important; width:55px !important; height:60px !important; right:8%; bottom:12%;"         fill="none" stroke="currentColor"
+         stroke-width="1.4" stroke-linecap="round"
+         stroke-linejoin="round" aria-hidden="true">
+        <path d="M48 45 C28 42 27 21 45 15 C58 8 75 21 69 37 C65 51 43 55 35 40 C27 27 41 17 53 23 C65 29 58 43 47 39 C40 36 43 29 49 29 C55 29 55 35 51 36"/>
+        <path d="M35 39 C22 33 19 46 32 53 C45 63 69 56 76 43 C83 31 75 23 69 24"/>
+        <path d="M52 56 C54 73 48 90 38 105"/>
+        <path d="M51 73 C32 61 21 69 20 79 C32 83 44 81 51 73"/>
+        <path d="M49 85 C64 72 77 76 82 85 C69 91 57 91 49 85"/>
+    </svg>
+</header>
+
+    
+<nav aria-label="Site navigation"><a href="index.html">♡ Journey Map</a><a href="reflections.html">Weekly Reflections</a><a href="steam-research.html" aria-current="page">Steam Research</a></nav>
+<main id="research-content">
+  <section class="research-intro" aria-labelledby="research-title">
+    <p class="journey-label">INDEPENDENT RESEARCH PRACTICE</p>
+    <h2 id="research-title">Beyond the Rankings: A Critical Exploration of Data Representation and Transparency on Steam</h2>
+    <p class="research-deck">I use Steam as a case study to examine how digital data becomes evidence: what a platform presents, what a spreadsheet changes, and what a visualisation invites us to believe.</p>
+    <p class="evidence-status"><strong>Evidence status.</strong> This account includes the reported findings supplied for the project. The source screenshots, workbook and five final visualisations are not yet available on this page. Their positions are explicitly marked below; the figures have not been independently recalculated here.</p>
+    <div class="research-contents" aria-label="On this page">
+      <a href="#motivation">01 Motivation</a><a href="#collection">02 Collection</a><a href="#cleaning">03 Cleaning</a><a href="#analysis">04 Analysis</a><a href="#reflection">05 Reflection</a><a href="#limitations">06 Limitations</a><a href="#references">07 References</a>
+    </div>
+  </section>
+
+  <section id="motivation">
+    <p class="section-number">01 / RESEARCH MOTIVATION</p>
+    <h2>Looking beyond a ranked list</h2>
+    <p>My purpose is not to establish which games are most popular. I am interested in how digital data practices shape what I can know. Steam provides a concrete setting in which a ranking appears clear and authoritative, while the steps needed to interpret and compare it remain a separate research task.</p>
+    <p>I ask to what extent platform-presented data represents reality. A list can accurately represent its own defined measure without describing every aspect of activity on a platform. I therefore need to distinguish the visible ranking from the broader reality I might be tempted to infer from it. Steam’s Charts overview presents separate Top Sellers and Most Played lists <a href="#ref-steam">[1]</a>; that separation prompts questions about measurement, rather than an assumption that all rankings describe the same thing.</p>
+    <p>My central question is whether accessibility necessarily produces transparency. Being able to view or copy a table helps me obtain data. It does not, by itself, explain every definition, missing value or relationship that matters to my analysis. I do not take that gap as evidence that Steam deliberately conceals information.</p>
+  </section>
+
+  <section id="collection">
+    <p class="section-number">02 / DATA COLLECTION</p>
+    <h2>From the platform to a working table</h2>
+    <p>The project compares two Top 100 rankings. I keep a distinction between the ranking pages, the raw Excel import and the later analytical tables. The reported summary includes 100 classified entries, but the evidence needed to identify the exact list behind that classification has not yet been supplied. I leave the collection date, collection method and regional settings unspecified.</p>
+    <p>The sequence below organises the intended evidence record from source capture to validation. It describes the questions I bring to each stage; the missing images must be added before individual transformations can be audited.</p>
+    <ol class="workflow"><li><div class="step-number">01</div><div><h3>Original ranking pages</h3><p>I begin with the platform’s presentation. The original captures should establish which two Top 100 lists I used and show the visible headings, scope and ordering. I cannot infer the collection date, region or ranking definitions from the reported results alone.</p><div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Original Steam ranking screenshots</p><small>Add both captured ranking pages, with their headings and visible context.</small></div></div></li><li><div class="step-number">02</div><div><h3>Raw data in Excel</h3><p>I distinguish the imported table from a cleaned analytical dataset. Preserving the raw import would let me trace a value back to what was displayed, rather than treating the spreadsheet as a transparent copy of the platform.</p><div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Raw Excel import screenshot</p><small>Add the unedited import showing column headings and original values.</small></div></div></li><li><div class="step-number">03</div><div><h3>Formatting and structural problems</h3><p>I examine whether displayed values can be analysed consistently. Currency symbols, percentage signs, blank cells and mixed text or number formats are checks to document, not problems I can confirm without the original file. A screenshot of this stage should identify the actual issue before any repair.</p><div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Formatting and structure screenshot</p><small>Add the actual problem view; do not substitute a recreated example.</small></div></div></li><li><div class="step-number">04</div><div><h3>Cleaning and classification</h3><p>I separate the source value from my interpretation. Paid, free-to-play and unknown are analytical categories whose rules need to be recorded. I retain unknown as a visible category rather than silently treating missing information as free or as zero.</p><div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Cleaning and classification screenshot</p><small>Add the cleaned columns and the classification rules used.</small></div></div></li><li><div class="step-number">05</div><div><h3>Matching and validation</h3><p>I use name matching as a preliminary link between the two lists, not as proof that every matched row identifies the same item. I would check duplicates, edition names, punctuation and unmatched rows against the source. Where available, stable identifiers would strengthen that check.</p><div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Matching and validation screenshot</p><small>Add the actual match table, checks and unresolved cases.</small></div></div></li></ol>
+  </section>
+
+  <section id="cleaning">
+    <p class="section-number">03 / DATA CLEANING AND TRANSFORMATION</p>
+    <h2>Making analytical decisions visible</h2>
+    <p>I treat cleaning as an interpretive stage. Changing a text-formatted price into a number, assigning a payment category or standardising a title can change which observations enter a calculation. A reproducible account should preserve the original field, the transformed field and the rule connecting them. I have not named particular formulas or software commands because the workbook is unavailable.</p>
+    <p>For classification, my working summary records 77 paid entries, 22 free-to-play entries and one unknown entry. These add up to 100. I keep the unknown entry separate: a missing or ambiguous value is not evidence of a zero price. The criteria used to distinguish free-to-play from other zero-price cases still need to be documented.</p>
+    <p>For discounts, I restrict the reported analysis to paid entries. Before interpreting its distribution, I need the discount values, the group boundaries and a decision about missing values. “No discount” and “discount not recorded” should not be merged automatically. If some of the 77 paid entries lack usable discount information, the analysed denominator must be stated separately.</p>
+    <p>For matching, I regard a name as a provisional key. Standardising spacing or case may help comparison, but more extensive changes could wrongly combine distinct editions. I would record those choices and review ambiguous matches rather than assuming that a formula has resolved identity.</p>
+  </section>
+
+  <section id="analysis">
+    <p class="section-number">04 / DATA ANALYSIS AND VISUALISATION</p>
+    <h2>Five views, with their conditions attached</h2>
+    <p>I read each visualisation alongside its denominator, transformation rules and limits. The summaries below retain the findings reported for this project. The original five charts are missing, so these are reserved evidence slots rather than substitute or reconstructed charts.</p>
+
+    <article class="visualisation" id="visualisation-1">
+      <p class="figure-number">VISUALISATION 01</p><h3>Payment classification</h3>
+      <p>The reported classification is <strong>77 paid, 22 free-to-play and one unknown entry</strong> out of 100. This describes the coded entries in the selected dataset, not the composition of the whole Steam catalogue or the distribution of players.</p>
+      <div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Final visualisation: payment classification</p><small>Add the original chart showing 77 paid, 22 free-to-play and one unknown entry.</small></div>
+    </article>
+    <article class="visualisation" id="visualisation-2">
+      <p class="figure-number">VISUALISATION 02</p><h3>Discount distribution among paid entries</h3>
+      <p>I use this view to examine how a commercial attribute is represented after classification. The discount bins, counts and original chart have not been supplied, so I cannot state which discount level is most frequent or describe the shape of the distribution. The paid-entry pool contains 77 records; the number with valid discount observations still needs confirmation.</p>
+      <div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Final visualisation: paid-entry discount distribution</p><small>Add the original chart, discount groups, counts and valid-observation denominator.</small></div>
+    </article>
+    <article class="visualisation" id="visualisation-3">
+      <p class="figure-number">VISUALISATION 03</p><h3>A reported correlation, with an incomplete method record</h3>
+      <p>The reported Pearson correlation is <strong>approximately 0.613, based on 32 observations</strong>. This indicates a positive linear association between the analysed variables in that subset. Their names, units, inclusion rules and paired values are not supplied, so I cannot identify the substantive relationship, reproduce the coefficient or assess outliers and statistical uncertainty.</p>
+      <p>I do not interpret correlation as causation. Nor do I generalise from these 32 observations to all 100 entries or the platform as a whole. If either variable is a ranking position, I must also explain that a smaller position number represents a higher rank before interpreting the direction.</p>
+      <div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Final visualisation: Pearson correlation</p><small>Add the original chart with named axes and the 32 paired observations; reported r ≈ 0.613.</small></div>
+    </article>
+    <article class="visualisation" id="visualisation-4">
+      <p class="figure-number">VISUALISATION 04</p><h3>Preliminary overlap between two Top 100 lists</h3>
+      <p>The preliminary reported overlap is <strong>43%, based on name matching</strong>. If each list contains 100 distinct entries and overlap means the shared count divided by 100, this corresponds to 43 shared entries. It is not automatically a Jaccard similarity score, which uses the union as its denominator. The match table and exact calculation need to accompany the chart.</p>
+      <p>I treat the percentage as provisional because naming differences, duplicate rows and ambiguous editions may alter the match count. List membership and ranking order are also different questions: two lists can share an entry while placing it very differently.</p>
+      <div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Final visualisation: ranking overlap</p><small>Add the original chart and validated match count; preliminary reported overlap 43%.</small></div>
+    </article>
+    <article class="visualisation" id="visualisation-5">
+      <p class="figure-number">VISUALISATION 05</p><h3>Ranking positions for six illustrative entries</h3>
+      <p>The project includes a comparison of six illustrative entries across the two rankings. Their names, positions and selection criteria have not been supplied, so I leave those details unfilled. I would use the view to examine how the same entry can occupy different positions under different measures, while making clear that six selected examples are not a representative sample.</p>
+      <p>Before reading any difference as meaningful, I would check the ranking definitions, capture timing and axis direction. A difference in position does not reveal the size of the underlying difference in sales, activity or any other measured quantity.</p>
+      <div class="evidence-placeholder"><span class="missing-label">Evidence placeholder · asset not supplied</span><p>Final visualisation: six-entry position comparison</p><small>Add the original chart with the six entry names, both ranking positions and selection rationale.</small></div>
+    </article>
+  </section>
+
+  <section id="reflection">
+    <p class="section-number">05 / CRITICAL REFLECTION</p>
+    <h2>Accessibility is a starting point for interpretation</h2>
+    <p>This practice shifts my attention from obtaining data to justifying the knowledge I produce with it. A visible list gives me an ordered representation. It does not give me unrestricted access to the reality behind that representation. I need to ask what is measured, what is omitted and which comparisons the available fields can support.</p>
+    <p>Some relationships between datasets only become visible after I join them. A ranking page presents its own ordering; a comparison of membership or position requires a matching rule, compatible observations and an explicit denominator. The need for that additional work does not establish deliberate concealment by the platform. It shows that presenting a dataset and explaining every possible relationship are different tasks.</p>
+    <p>My own decisions are part of this process. Treating an unknown as missing rather than zero, choosing discount groups, accepting a title match or selecting six examples influences the resulting account. Those choices are not simply technical housekeeping. They shape which patterns become visible and which claims appear plausible.</p>
+    <p>I therefore understand transparency as a responsibility I also hold as a researcher. I should preserve uncertainty, distinguish observations from interpretations, explain exclusions and make chart labels consistent with what was actually counted. I should report an association without implying a causal mechanism, and retain conflicting or incomplete evidence rather than designing it out of the story.</p>
+    <p>For me, responsible visualisation means making the route from source to claim inspectable. A persuasive graphic should invite scrutiny of the data and method, not replace that scrutiny. This is why the unfinished evidence slots remain visible here instead of being filled with invented images or more confident conclusions.</p>
+  </section>
+
+  <section id="limitations">
+    <p class="section-number">06 / RESEARCH LIMITATIONS</p>
+    <h2>What I can and cannot conclude</h2>
+    <ul class="limitations-list">
+      <li><strong>Evidence is incomplete.</strong> The source captures, workbook, cleaning record, matching table and five original charts are missing. The reported findings have not been independently reproduced on this page.</li>
+      <li><strong>Collection context is unspecified.</strong> No collection date, interval, regional setting or exact pair of ranking URLs is recorded in the supplied brief. The current Steam page is contextual reference material, not a replacement for the historical captures.</li>
+      <li><strong>Selection constrains inference.</strong> Two Top 100 lists are selected views, not a random sample of the catalogue or its users. Their overlap cannot establish a general measure of popularity.</li>
+      <li><strong>Classification and missingness matter.</strong> The unknown entry and the unconfirmed availability of discount values limit interpretation. Coding rules need to be explicit.</li>
+      <li><strong>Matching remains provisional.</strong> Name matching can create false matches and miss genuine ones. The 43% figure depends on validation and the denominator used.</li>
+      <li><strong>The correlation has limited context.</strong> A coefficient from 32 observations requires variable definitions, inclusion rules and inspection of the paired data. It provides no causal conclusion.</li>
+      <li><strong>Six examples are illustrative.</strong> Without their selection rationale and actual positions, I cannot assess how they relate to the wider lists.</li>
+    </ul>
+  </section>
+
+  <section id="references">
+    <p class="section-number">07 / REFERENCES</p>
+    <h2>Sources and the evidence record</h2>
+    <ol class="references-list">
+      <li id="ref-steam">Valve. <a href="https://store.steampowered.com/charts/">Steam Charts: Charts Overview</a>. Consulted 7 December 2026 for platform context. This is not the project’s collection date.</li>
+      <li>My project brief: reported classification counts, Pearson coefficient and sample size, preliminary name-match overlap, and the six-entry comparison scope. These are working research findings, not independently verified results.</li>
+    </ol>
+    <p class="reference-gap"><strong>References to add:</strong> the exact two captured ranking URLs and collection context, the original Excel workbook, transformation and validation records, and five chart exports. No academic bibliography has been supplied, so I have not added unverified scholarly references.</p>
+  </section>
+  <p class="research-return"><a class="next-step" href="index.html">Back to Journey Map ♡</a></p>
+</main>
+<script src="journey.js?v=2"></script>
+</body></html>

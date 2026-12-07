@@ -1,0 +1,34 @@
+/* Research page additions; the shared site styles remain unchanged. */
+.steam-research main { max-width: 1000px; }
+.steam-research #research-title { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(32px, 4.4vw, 51px); line-height: 1.16; margin: 16px 0 22px; }
+.steam-research .research-intro { background: linear-gradient(135deg, #fff9fc, #f4edfa); }
+.steam-research .research-deck { font-size: 18px; }
+.steam-research .evidence-status { background: #fff; padding: 18px 22px; border-left: 3px solid #aa8abd; border-radius: 0 14px 14px 0; font-size: 14px; }
+.research-contents { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 25px; }
+.research-contents a { border: 1px solid #e2cee9; border-radius: 24px; padding: 9px 15px; background: #fff9; font-size: 13px; text-decoration: none; }
+.steam-research .section-number, .steam-research .figure-number { color: #795f88; font-size: 12px; letter-spacing: 1.5px; margin: 0 0 12px; }
+.steam-research h3 { color: #795f88; }
+.steam-research section { scroll-margin-top: 20px; }
+.workflow { list-style: none; padding: 0; margin: 28px 0 0; }
+.workflow li { display: grid; grid-template-columns: 40px minmax(0,1fr); gap: 15px; padding: 22px 0; border-top: 1px solid #eee1f1; }
+.step-number { background: #f3d6e8; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; color: #795f88; }
+.workflow h3 { margin-top: 5px; }
+.evidence-placeholder { padding: 25px; border: 1px dashed #ad91bc; border-radius: 16px; background: #faf6fc; margin: 20px 0 5px; overflow-wrap: anywhere; }
+.evidence-placeholder .missing-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #795f88; }
+.evidence-placeholder p { margin: 12px 0 7px; font-weight: 600; }
+.evidence-placeholder small { display: block; font-size: 13px; line-height: 1.7; }
+.visualisation { padding: 26px 0; border-top: 1px solid #e6d5eb; }
+.visualisation:last-child { padding-bottom: 0; }
+.limitations-list, .references-list { padding-left: 23px; line-height: 1.9; }
+.limitations-list li, .references-list li { margin: 15px 0; }
+.reference-gap { background: #faf6fc; border-radius: 14px; padding: 18px; }
+.steam-research nav a { display: inline-block; margin: 7px 12px; }
+.steam-research a { overflow-wrap: anywhere; }
+.skip-link { position: absolute; top: -100px; left: 20px; z-index: 10; padding: 12px; background: white; color: #66576e; }
+.skip-link:focus { top: 12px; }
+@media (max-width: 600px) {
+  .steam-research .workflow li { grid-template-columns: 1fr; gap: 8px; }
+  .evidence-placeholder { padding: 18px; }
+  .steam-research .research-deck { font-size: 16px; }
+  .steam-research .evidence-status { padding: 15px; }
+}
