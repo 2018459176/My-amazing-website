@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const weeks = [2, 3, 4, 5];
+    const weeks = [2, 3, 4, 5, 6];
     let visited = new Set();
     try {
         const saved = JSON.parse(localStorage.getItem("vicky-journey") || "[]");
@@ -17,14 +17,37 @@ document.addEventListener("DOMContentLoaded", () => {
         stop.setAttribute("aria-label", `Explore Week ${value}`);
     });
     const progress = document.getElementById("journey-progress");
-    if (progress) progress.textContent = visited.size === 4
-        ? "Journey completed! ✦" : `${visited.size} / 4 discoveries explored ♡`;
+    if (progress) progress.textContent = visited.size === weeks.length
+        ? "Journey completed! ✦" : `${visited.size} / ${weeks.length} discoveries explored ♡`;
     const filename = location.pathname.split("/").pop();
     document.querySelectorAll("nav a").forEach(link => {
         if (link.getAttribute("href") === filename) link.setAttribute("aria-current", "page");
     });
     // Preserve links to the former weekly sections on the homepage.
-    if (document.getElementById("digital-practices") && /^#week[2-5]$/.test(location.hash)) {
+    if (document.getElementById("digital-practices") && /^#week[2-6]$/.test(location.hash)) {
         location.replace(`week${location.hash.slice(5)}.html`);
     }
 });
+
+
+const rail=document.querySelector('#trail');
+if(rail){
+ const [prev,next]=document.querySelectorAll('.arrow'), tabs=[...document.querySelectorAll('.pages button')];
+ const page=()=>Math.round(rail.scrollLeft/rail.clientWidth);
+ function sync(){
+  const n=page();
+  prev.disabled=n===0;next.disabled=n===1;
+  tabs.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===n)));
+ }
+ function go(n,instant=false){
+  rail.scrollTo({left:n*rail.clientWidth,behavior:instant||matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ }
+ prev.onclick=()=>go(0);next.onclick=()=>go(1);
+ tabs.forEach((t,i)=>t.onclick=()=>go(i));
+ rail.addEventListener('scroll',sync,{passive:true});
+ rail.addEventListener('keydown',e=>{
+  if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();rail.focus({preventScroll:true});go(Number(e.key==='ArrowRight'))}
+ });
+ if(location.hash==='#map2')go(1,true);
+ sync();
+}
