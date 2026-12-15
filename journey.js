@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const weeks = [2, 3, 4, 5, 6];
+    const weeks = [2, 3, 4, 5, 6, 7];
     let visited = new Set();
     try {
         const saved = JSON.parse(localStorage.getItem("vicky-journey") || "[]");
@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (link.getAttribute("href") === filename) link.setAttribute("aria-current", "page");
     });
     // Preserve links to the former weekly sections on the homepage.
-    if (document.getElementById("digital-practices") && /^#week[2-6]$/.test(location.hash)) {
+    if (document.getElementById("digital-practices") && /^#week[2-7]$/.test(location.hash)) {
         location.replace(`week${location.hash.slice(5)}.html`);
     }
 });
