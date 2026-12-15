@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const weeks = [2, 3, 4, 5, 6, 7];
+    const weeks = [2, 3, 4, 5, 6, 7, 8];
     let visited = new Set();
     try {
         const saved = JSON.parse(localStorage.getItem("vicky-journey") || "[]");
@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (link.getAttribute("href") === filename) link.setAttribute("aria-current", "page");
     });
     // Preserve links to the former weekly sections on the homepage.
-    if (document.getElementById("digital-practices") && /^#week[2-7]$/.test(location.hash)) {
+    if (document.getElementById("digital-practices") && /^#week[2-8]$/.test(location.hash)) {
         location.replace(`week${location.hash.slice(5)}.html`);
     }
 });
@@ -36,18 +36,18 @@ if(rail){
  const page=()=>Math.round(rail.scrollLeft/rail.clientWidth);
  function sync(){
   const n=page();
-  prev.disabled=n===0;next.disabled=n===1;
+  prev.disabled=n===0;next.disabled=n===tabs.length-1;
   tabs.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===n)));
  }
  function go(n,instant=false){
   rail.scrollTo({left:n*rail.clientWidth,behavior:instant||matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
  }
- prev.onclick=()=>go(0);next.onclick=()=>go(1);
+ prev.onclick=()=>go(page()-1);next.onclick=()=>go(page()+1);
  tabs.forEach((t,i)=>t.onclick=()=>go(i));
  rail.addEventListener('scroll',sync,{passive:true});
  rail.addEventListener('keydown',e=>{
-  if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();rail.focus({preventScroll:true});go(Number(e.key==='ArrowRight'))}
+  if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();rail.focus({preventScroll:true});go(page()+(e.key==='ArrowRight'?1:-1))}
  });
- if(location.hash==='#map2')go(1,true);
+ if(/^#map[123]$/.test(location.hash))go(Number(location.hash.slice(-1))-1,true);
  sync();
 }
